@@ -1,6 +1,6 @@
-I'm a Master's student in Cloud and DevOps, working in an apprenticeship. I like automating things, building reliable systems, and shipping open-source tools. Daily driver: Linux (EndeavourOS + KDE Plasma).
+I'm a full-stack & DevOps developer, apprentice at Paris je t'aime (the Paris tourist office) and Master's student in Cloud & DevOps at ETNA. At work I build data pipelines, APIs and an MCP server, then run them in production. I like automating things, building reliable systems, and shipping open-source tools. Daily driver: Linux (EndeavourOS + KDE Plasma).
 
-<img src="assets/header.svg" alt="whoami: Mathis / Mvth1s, Cloud and DevOps student" width="100%">
+<img src="assets/header.svg" alt="whoami: Mathis / Mvth1s, full-stack & DevOps developer" width="100%">
 
 <img src="assets/stats.svg" alt="GitHub stats" width="100%">
 
