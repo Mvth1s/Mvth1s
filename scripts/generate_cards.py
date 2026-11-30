@@ -123,7 +123,7 @@ def header_svg(now):
 <animate attributeName="x" from="24" to="{24 + name_w + 4:.0f}" begin="1.8s" dur="1.2s" fill="freeze"/>
 <animate attributeName="opacity" values="1;0;1" dur="1s" begin="1.8s" calcMode="discrete" repeatCount="indefinite"/>
 </rect>
-{line(140, "Cloud & DevOps student (MSc) - France", 3.2, 15, MID)}
+{line(140, "Full-stack & DevOps (MSc) - France", 3.2, 15, MID)}
 {line(164, "automation | open-source | reliable systems", 3.5, 15, MID)}"""
     return frame(200, "~/whoami", body, now)
 
